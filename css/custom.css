@@ -1,0 +1,7 @@
+body {
+    background: rgba(0, 0, 0, 0) url("../images/bg.jpg") no-repeat fixed center top !important;
+}
+.m_top_10 {
+    margin-top: 10px;
+}
+.logo img{width: 122px;}
